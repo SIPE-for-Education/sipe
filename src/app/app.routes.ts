@@ -52,6 +52,11 @@ export const routes: Routes = [
     data: { public: true },
   },
   {
+    path: 'terms-of-use',
+    loadComponent: () => import('./pages/terms-of-use/terms-of-use').then((m) => m.TermsOfUse),
+    data: { public: true },
+  },
+  {
     path: 'support',
     loadComponent: () => import('./pages/support/support').then((m) => m.Support),
   },
