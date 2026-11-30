@@ -216,6 +216,15 @@
   color: var(--navy-blue);
 }
 
+.terms-content a {
+  color: var(--purple);
+  font-weight: 600;
+}
+
+.terms-content a:hover {
+  color: var(--dark-purple);
+}
+
 .contact-list {
   padding-left: 0 !important;
   list-style: none;
