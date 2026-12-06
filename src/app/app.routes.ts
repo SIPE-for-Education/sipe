@@ -36,7 +36,7 @@ export const routes: Routes = [
   {
     path: 'privacy-policies',
     loadComponent: () =>
-      import('./pages/privacy-policies/privacy-policies').then((m) => m.PrivacyPolicies),
+      import('./pages/legal/privacy-policies/privacy-policies').then((m) => m.PrivacyPolicies),
     data: { public: true },
   },
   {
@@ -59,7 +59,7 @@ export const routes: Routes = [
   },
   {
     path: 'terms-of-use',
-    loadComponent: () => import('./pages/terms-of-use/terms-of-use').then((m) => m.TermsOfUse),
+    loadComponent: () => import('./pages/legal/terms-of-use/terms-of-use').then((m) => m.TermsOfUse),
     data: { public: true },
   },
   {

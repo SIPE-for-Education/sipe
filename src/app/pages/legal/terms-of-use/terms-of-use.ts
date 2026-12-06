@@ -4,15 +4,15 @@ import { RouterLink } from '@angular/router';
 
 @Component({
   imports: [RouterLink],
-  selector: 'app-privacy-policies',
-  styleUrl: './privacy-policies.scss',
-  templateUrl: './privacy-policies.html',
+  selector: 'app-terms-of-use',
+  styleUrl: '../legal.scss',
+  templateUrl: './terms-of-use.html',
   standalone: true,
 })
-export class PrivacyPolicies implements OnInit {
+export class TermsOfUse implements OnInit {
   private titleService = inject(Title);
 
   ngOnInit(): void {
-    this.titleService.setTitle('SIPE - Política de Privacidade');
+    this.titleService.setTitle('SIPE - Termos de Uso');
   }
 }
