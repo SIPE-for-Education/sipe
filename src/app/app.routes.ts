@@ -40,6 +40,12 @@ export const routes: Routes = [
     data: { public: true },
   },
   {
+    path: 'protecao-de-dados',
+    loadComponent: () =>
+      import('./pages/legal/data-protection/data-protection').then((m) => m.DataProtection),
+    data: { public: true },
+  },
+  {
     path: 'review',
     loadComponent: () => import('./pages/review/review').then((m) => m.Review),
   },
