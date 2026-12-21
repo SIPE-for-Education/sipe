@@ -34,6 +34,18 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/planning/planning').then((m) => m.Planning),
   },
   {
+    path: 'privacy-policies',
+    loadComponent: () =>
+      import('./pages/legal/privacy-policies/privacy-policies').then((m) => m.PrivacyPolicies),
+    data: { public: true },
+  },
+  {
+    path: 'protecao-de-dados',
+    loadComponent: () =>
+      import('./pages/legal/data-protection/data-protection').then((m) => m.DataProtection),
+    data: { public: true },
+  },
+  {
     path: 'review',
     loadComponent: () => import('./pages/review/review').then((m) => m.Review),
   },
@@ -49,6 +61,11 @@ export const routes: Routes = [
   {
     path: 'signup',
     loadComponent: () => import('./pages/signup/signup').then((m) => m.Signup),
+    data: { public: true },
+  },
+  {
+    path: 'terms-of-use',
+    loadComponent: () => import('./pages/legal/terms-of-use/terms-of-use').then((m) => m.TermsOfUse),
     data: { public: true },
   },
   {
